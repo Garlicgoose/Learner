@@ -1,0 +1,9 @@
+{
+  "id": "learner",
+  "name": "Learner",
+  "version": "0.2.0",
+  "minAppVersion": "1.9.0",
+  "description": "从 Markdown 学习笔记打开题目、记录自测并安排复习。",
+  "author": "Garlicgoose",
+  "isDesktopOnly": false
+}

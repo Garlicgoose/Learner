@@ -1,0 +1,36 @@
+filters:
+  and:
+    - 'file.inFolder("题库")'
+    - 'file.ext == "md"'
+properties:
+  note.type:
+    displayName: 题型
+  note.subject:
+    displayName: 学科
+  note.knowledge:
+    displayName: 知识点
+  note.minutes:
+    displayName: 分钟
+  note.source:
+    displayName: 来源
+views:
+  - type: table
+    name: 全部题目
+    groupBy:
+      property: note.subject
+      direction: ASC
+    order:
+      - file.name
+      - note.type
+      - note.knowledge
+      - note.minutes
+      - note.source
+  - type: table
+    name: Excel 公式与条件
+    filters:
+      and:
+        - 'file.hasLink(link("已整理笔记/Excel/Excel 公式 LET IFS 与 SUMIFS"))'
+    order:
+      - file.name
+      - note.knowledge
+      - note.minutes
